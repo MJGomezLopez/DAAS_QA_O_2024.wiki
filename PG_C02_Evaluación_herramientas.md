@@ -1,11 +1,11 @@
 |                            | Codacy | Codebeat | Code Climate | SonarQube |
 |----------------------------|--------|----------|--------------|-----------|
-| Nombre medida1	         |        | 	     |		        |	        | 
-| Nombre medida2	         |        | 	     |		        |	        | 
-| Nombre medida3	         |        | 	     |		        |	        | 
-| Nombre medida4	         |        | 	     |		        |	        | 
-| Nombre medida5	         |        | 	     |		        |	        | 
-| Nombre medida6	         |        | 	     |		        |	        | 
-| Nombre medida7	         |        | 	     |		        |	        | 
+| 1 - Nº Lenguajes Soportados 	         |        | 	     |		        |	19        | 
+| 2 - Integración repositorios	         |        | 	     |		        |	 5       | 
+| 3 - Servicio	         |        | 	     |		        |	 Cloud       | 
+| 4 - Nº Métricas de código         |        | 	     |		        |	        | 
+| 5 - Nº características	         |        | 	     |		        |	        | 
+| 6 - Idioma	         |        | 	     |		        |	No        | 
+| 7 - Detección de errores	         |        | 	     |		        |	Sí        | 
 
 ** Añadir en la cabecera un enlace a un vídeo generado por el grupo de estudiantes donde se expliquen los valores de las medidas. En el vídeo deberían participar todos los integrantes del grupo. 
