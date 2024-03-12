@@ -1,13 +1,13 @@
 
-| Nombre medida 1      | 						  |
+| Nombre medida 1      | 	Lenguaje de programación sobre los que trabajan					  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |          ¿Número de lenguajes soportados?                |
+| Método de aplicación |               Obtener el número de lenguajes soportados por la herramienta           |
+| Medición fórmula     |              NL = Número lenguajes soportados. L = lenguaje            |
+| Interpretación       |              0 <= NL Cuanto mayor sea NL mejor.            |
+| Tipo escala          |              Absoluta            |
+| Tipo medida          |              NL = count L            |
+| Fuente de medición   |          Revisión de la última versión de la herramienta y su documentación                |
 
 
 
