@@ -2,9 +2,9 @@
 |----------------------------|--------|----------|--------------|-----------|
 | 1 - Nº Lenguajes Soportados 	         |    15    | 	     |		        |	19        | 
 | 2 - Integración repositorios	         |    3    | 	     |		        |	 5       | 
-| 3 - Servicio	         |        | 	     |		        |	 Cloud       | 
-| 4 - Nº Métricas de código         |        | 	     |		        |	        | 
-| 5 - Nº características	         |        | 	     |		        |	        | 
+| 3 - Servicio	         |        | 	cloud     |		        |	 Cloud       | 
+| 4 - Nº Métricas de código         |    5    | 	     |		        |	        | 
+| 5 - Nº características	         |    4    | 	     |		        |	        | 
 | 6 - Idioma	         |        | 	     |		        |	No        | 
 | 7 - Detección de errores	         |        | 	     |		        |	Sí        | 
 
