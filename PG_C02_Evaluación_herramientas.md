@@ -1,7 +1,7 @@
 |                            | Codacy | Codebeat | Code Climate | SonarQube |
 |----------------------------|--------|----------|--------------|-----------|
-| 1 - Nº Lenguajes Soportados 	         |        | 	     |		        |	19        | 
-| 2 - Integración repositorios	         |        | 	     |		        |	 5       | 
+| 1 - Nº Lenguajes Soportados 	         |    15    | 	     |		        |	19        | 
+| 2 - Integración repositorios	         |    3    | 	     |		        |	 5       | 
 | 3 - Servicio	         |        | 	     |		        |	 Cloud       | 
 | 4 - Nº Métricas de código         |        | 	     |		        |	        | 
 | 5 - Nº características	         |        | 	     |		        |	        | 
