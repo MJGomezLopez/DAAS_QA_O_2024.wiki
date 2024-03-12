@@ -10,16 +10,15 @@
 | Fuente de medición   |          Revisión de la última versión de la herramienta y su documentación                |
 
 
-
-| Nombre medida 2      | 	Número de métricas de código que calcula.					  |
+| Nombre medida 2      | 						  |
 |----------------------|--------------------------|
-| Propósito            |        ¿Cuantas métricas diferentes para medir la calidad del código pueden emplearse en la herramienta?                  |
-| Método de aplicación |        Obtiene, mediante conteo, el total de métricas soportadas por la herramienta.                  |
-| Medición fórmula     |        NM = Número de métricas soportadas. M = Métrica.                  |
-| Interpretación       |         0 <= NM. Será mejor cuanto mayor sea el valor de NM.                 |
-| Tipo escala          |         Absoluta                 |
-| Tipo medida          |           NM = count M               |
-| Fuente de medición   |           Disponible consultando la documentación de la herramienta en función de la versión.               |
+| Propósito            |                          |
+| Método de aplicación |                          |
+| Medición fórmula     |                          |
+| Interpretación       |                          |
+| Tipo escala          |                          |
+| Tipo medida          |                          |
+| Fuente de medición   |                          |
 
 
 | Nombre medida 3      | 						  |
@@ -32,16 +31,15 @@
 | Tipo medida          |                          |
 | Fuente de medición   |                          |
 
-
-| Nombre medida 4      | 						  |
+| Nombre medida 4      | 	Número de métricas de código que calcula.					  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |        ¿Cuantas métricas diferentes para medir la calidad del código pueden emplearse en la herramienta?                  |
+| Método de aplicación |        Obtiene, mediante conteo, el total de métricas soportadas por la herramienta.                  |
+| Medición fórmula     |        NM = Número de métricas soportadas. M = Métrica.                  |
+| Interpretación       |         0 <= NM. Será mejor cuanto mayor sea el valor de NM.                 |
+| Tipo escala          |         Absoluta                 |
+| Tipo medida          |           NM = count M               |
+| Fuente de medición   |           Disponible consultando la documentación de la herramienta en función de la versión.               |
 
 
 | Nombre medida 5      | 						  |
