@@ -2,9 +2,7 @@
 
 
 ## Conclusiones Codebeat
-
-
-
+Codebeat ofrece una amplia cobertura de 15 lenguajes de programación y soporta la integración con los principales repositorios como GitHub, Bitbucket y GitLab, ya sea en la nube o de forma independiente. Con más de 50 métricas de código y características que abordan la fiabilidad, seguridad y mantenibilidad, junto con reglas y exportación a múltiples formatos, Codebeat es una herramienta versátil para evaluar y mejorar la calidad del código. Sin embargo, la falta de gestión de revisiones manuales y falsos positivos puede ser una limitación para algunos usuarios, aunque ofrece opciones de licencia tanto de pago como de código abierto para adaptarse a diferentes necesidades.
 ## Conclusiones Codacy
 
 
