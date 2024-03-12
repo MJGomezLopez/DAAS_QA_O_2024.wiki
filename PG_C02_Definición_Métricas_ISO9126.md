@@ -10,10 +10,10 @@
 | Fuente de medición   |          Revisión de la última versión de la herramienta y su documentación                |
 
 
-| Nombre medida 2      | 						  |
+| Nombre medida 2      | 	Integraccion con repositorios					  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
+| Propósito            |    ¿Cuanto servicios de control de repositorios estan integrados con la herramienta?                      |
+| Método de aplicación |    Conocer el numero de servicios que esta integrado con la herramienta                      |
 | Medición fórmula     |                          |
 | Interpretación       |                          |
 | Tipo escala          |                          |
@@ -21,10 +21,10 @@
 | Fuente de medición   |                          |
 
 
-| Nombre medida 3      | 						  |
+| Nombre medida 3      | 	Tipo de herramienta					  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
+| Propósito            |    ¿Es una herramienta indepentiente o de claud?                      |
+| Método de aplicación |    Conocer si es una herramienta independiente o de claud                      |
 | Medición fórmula     |                          |
 | Interpretación       |                          |
 | Tipo escala          |                          |
@@ -42,10 +42,10 @@
 | Fuente de medición   |           Disponible consultando la documentación de la herramienta en función de la versión.               |
 
 
-| Nombre medida 5      | 						  |
+| Nombre medida 5      | 	Numero de caracteristica ISO/IEC 25000					  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
+| Propósito            |   ¿Cuantas caracteristicas de la ISO tienen la herramienta?                       |
+| Método de aplicación |   Conocer cuantas caracteristicas tiene la ISO sobre las herramientas                       |
 | Medición fórmula     |                          |
 | Interpretación       |                          |
 | Tipo escala          |                          |
@@ -53,60 +53,60 @@
 | Fuente de medición   |                          |
 
 
-| Nombre medida 6      | 						  |
+| Nombre medida 6      | 	Configuración Reglas/issue/heurísticas					  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
+| Propósito            |    ¿Es posible configurar las Reglas/issue/heurísticas?                      |
+| Método de aplicación |     Conocer las configuraciones de las tres reglas                      |
 | Medición fórmula     |                          |
 | Interpretación       |                          |
 | Tipo escala          |                          |
 | Tipo medida          |                          |
 | Fuente de medición   |                          |
 
-| Nombre medida 7     | 						  |
+| Nombre medida 7     | 	Exportación					  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
+| Propósito            |    ¿Cauntas exportaciones tienen las herramientas?                      |
+| Método de aplicación |     Conocer todos los formatos de exportación que tienen las herramientas                     |
 | Medición fórmula     |                          |
 | Interpretación       |                          |
 | Tipo escala          |                          |
 | Tipo medida          |                          |
 | Fuente de medición   |                          |
 
-| Nombre medida 8     | 						  |
+| Nombre medida 8     | 	Indicadores graficos					  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
+| Propósito            |     ¿Cuantos indicadores graficos tienen las herramientas?                     |
+| Método de aplicación |     Conocer  todos los indicadores graficos que tienen las herramientas                   |
 | Medición fórmula     |                          |
 | Interpretación       |                          |
 | Tipo escala          |                          |
 | Tipo medida          |                          |
 | Fuente de medición   |                          |
 
-| Nombre medida 9     | 						  |
+| Nombre medida 9     | 	Deuda tecnica					  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
+| Propósito            |     ¿Que deudas tecnicas tienen las herramientas?                     |
+| Método de aplicación |     Conocer las  tecnicas que tienen las herramientas                    |
 | Medición fórmula     |                          |
 | Interpretación       |                          |
 | Tipo escala          |                          |
 | Tipo medida          |                          |
 | Fuente de medición   |                          |
 
-| Nombre medida 10     | 						  |
+| Nombre medida 10     |   Revisiones Manuales y falsos positivos					      |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
+| Propósito            |    ¿Que revisiones manuales y falsos positivos tienen las herramientas?                      |
+| Método de aplicación |    Conocer las revisiones manuales y falsos positivos                      |
 | Medición fórmula     |                          |
 | Interpretación       |                          |
 | Tipo escala          |                          |
 | Tipo medida          |                          |
 | Fuente de medición   |                          |
 
-| Nombre medida 11     | 						  |
+| Nombre medida 11     | 	Tipo de licencia					  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
+| Propósito            |     ¿Que tipo de licencia tienen las herramientas?                     |
+| Método de aplicación |     Conocer si la licencia es pago o gratuita                     |
 | Medición fórmula     |                          |
 | Interpretación       |                          |
 | Tipo escala          |                          |
