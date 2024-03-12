@@ -10,9 +10,9 @@
 | Fuente de medición   |          Revisión de la última versión de la herramienta y su documentación                |
 
 
-| Nombre medida 2      | 	Integraccion con repositorios					  |
+| Nombre medida 2      | 	Integración de la herramienta con repositorios					  |
 |----------------------|--------------------------|
-| Propósito            |    ¿Cuanto servicios de control de repositorios estan integrados con la herramienta?                      |
+| Propósito            |    ¿Cuántos servicios de control de repositorios están integrados con la herramienta?                      |
 | Método de aplicación |    Conocer el numero de servicios que esta integrado con la herramienta                      |
 | Medición fórmula     |  IC: Número de servicios de control de repositorios integrados con la herramienta. S: Número total de servicios de control de repositorios disponibles.                         |
 | Interpretación       |   II = IC / S              |
@@ -33,7 +33,7 @@
 
 | Nombre medida 4      | 	Número de métricas de código que calcula.					  |
 |----------------------|--------------------------|
-| Propósito            |        ¿Cuantas métricas diferentes para medir la calidad del código pueden emplearse en la herramienta?                  |
+| Propósito            |        ¿Cuántas métricas diferentes para medir la calidad del código pueden emplearse en la herramienta?                  |
 | Método de aplicación |        Obtiene, mediante conteo, el total de métricas soportadas por la herramienta.                  |
 | Medición fórmula     |        NM = Número de métricas soportadas. M = Métrica.                  |
 | Interpretación       |         0 <= NM. Será mejor cuanto mayor sea el valor de NM.                 |
@@ -53,7 +53,7 @@
 | Fuente de medición   | Documentación oficial de la herramienta o especificaciones proporcionadas por el proveedor.                       |
 
 
-| Nombre medida 6      | Configuración Reglas/issue/heurísticas					  |
+| Nombre medida 6      | Configuración Reglas/issues/heurísticas					  |
 |----------------------|--------------------------|
 | Propósito            | Determinar si la herramienta permite a los usuarios configurar las reglas, issues y heurísticas según las necesidades del proyecto o equipo.                      |
 | Método de aplicación | Revisar la documentación y funcionalidades de la herramienta para verificar si ofrece opciones de configuración para reglas, issues y heurísticas.                      |
@@ -112,3 +112,4 @@
 | Tipo escala          | Nominal (binaria)                     |
 | Tipo medida          | Cualitativa                          |
 | Fuente de medición   | Documentación oficial de la herramienta o términos de uso proporcionados por el proveedor.                      |
+
