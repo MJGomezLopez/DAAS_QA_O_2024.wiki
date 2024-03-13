@@ -92,24 +92,3 @@
 | Tipo escala          | Escala discreta (número entero o valores continuos)                     |
 | Tipo medida          | Cuantitativa o cualitativa, dependiendo de cómo se mida y represente la deuda técnica en la herramienta.                      |
 | Fuente de medición   | Datos proporcionados por las herramientas de análisis de código estático o métricas de calidad del código.                      |
-
-| Nombre medida 10     | Revisiones manuales y falsos positivos					      |
-|----------------------|--------------------------|
-| Propósito            | Identificar si las herramientas ofrecen funcionalidades para gestionar revisiones manuales de problemas de código y marcar falsos positivos.                      |
-| Método de aplicación | Revisar las características y documentación de las herramientas para determinar si proporcionan herramientas para que los usuarios revisen y gestionen manualmente los problemas de código identificados, y para marcar falsos positivos.                      |
-| Medición fórmula     | No aplica (es una característica binaria, sí o no)                      |
-| Interpretación       | Las herramientas que ofrecen la capacidad de gestionar revisiones manuales y marcar falsos positivos permiten a los usuarios mejorar la precisión y relevancia de los análisis de calidad del código.                      |
-| Tipo escala          | Nominal (binaria)                      |
-| Tipo medida          | Cualitativa                          |
-| Fuente de medición   | Documentación oficial de la herramienta o experiencia del usuario.                      |
-
-| Nombre medida 11     | Tipo de licencia					  |
-|----------------------|--------------------------|
-| Propósito            | Determinar si la herramienta está disponible bajo una licencia de pago o de código abierto.                     |
-| Método de aplicación | Revisar la documentación y los términos de uso de la herramienta para identificar si requiere un pago o si es de código abierto.                     |
-| Medición fórmula     | No aplica (es una característica binaria, de pago o de código abierto)                     |
-| Interpretación       | Las herramientas bajo licencia de pago generalmente requieren una suscripción o pago único para acceder a todas las funcionalidades, mientras que las de código abierto pueden ser gratuitas y ofrecer acceso completo al código fuente.                      |
-| Tipo escala          | Nominal (binaria)                     |
-| Tipo medida          | Cualitativa                          |
-| Fuente de medición   | Documentación oficial de la herramienta o términos de uso proporcionados por el proveedor.                      |
-
