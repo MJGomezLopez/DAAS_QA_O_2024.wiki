@@ -9,7 +9,7 @@ También ofrece resultados exportables hasta en 4 formatos y tiene versión tant
 ## Conclusiones Code Climate
 Code Climate es una herramienta completa y versátil para mejorar la calidad del código, con amplio soporte para diferentes lenguajes, integraciones con plataformas populares, capacidad de personalización y generación de informes detallados. Su enfoque en métricas de calidad y facilidad de uso lo convierten en una opción atractiva para equipos de desarrollo en diversos entornos.
 ## Conclusión de general 
-
+Cada herramienta tiene sus propias fortalezas y debilidades, y la elección dependerá en última instancia de las necesidades específicas del equipo de desarrollo, las características del proyecto y los recursos disponibles. Sin embargo, todas ellas contribuyen significativamente a la mejora continua de la calidad del código y, por lo tanto, son valiosas en el proceso de desarrollo de software.
 
 
 
