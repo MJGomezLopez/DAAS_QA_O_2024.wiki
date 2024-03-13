@@ -3,6 +3,10 @@ SonarQube es una herramienta de análisis estático de código que se utiliza pa
 ## Conclusiones Codebeat
 Codebeat ofrece una amplia cobertura de 15 lenguajes de programación y soporta la integración con los principales repositorios como GitHub, Bitbucket y GitLab, ya sea en la nube o de forma independiente. Con más de 50 métricas de código y características que abordan la fiabilidad, seguridad y mantenibilidad, junto con reglas y exportación a múltiples formatos, Codebeat es una herramienta versátil para evaluar y mejorar la calidad del código. Sin embargo, la falta de gestión de revisiones manuales y falsos positivos puede ser una limitación para algunos usuarios, aunque ofrece opciones de licencia tanto de pago como de código abierto para adaptarse a diferentes necesidades.
 ## Conclusiones Codacy
+Codacy es una poderosa herramienta de análisis de código que ayuda a mantener unos estándares de calidad de código muy altos a la vez que reduce drásticamente los errores. Tiene una gran capacidad de automatización y es muy configurable.
+Es además una de las herramientas de análisis de código que más lenguajes de programación puede evaluar, es capaz de integrarse con hasta 5 de los repositorios más conocidos y usados a nivel mundial y automatiza gran parte del proceso de revisión del código.
+También ofrece resultados exportables hasta en 4 formatos y tiene versión tanto gratuita(que usamos en esta práctica) como de pago(más completa)
+
 ## Conclusiones Code Climate
 ## Conclusión de general 
 
