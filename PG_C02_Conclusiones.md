@@ -5,7 +5,7 @@ Codebeat ofrece una amplia cobertura de 15 lenguajes de programación y soporta 
 ## Conclusiones Codacy
 Codacy es una poderosa herramienta de análisis de código que ayuda a mantener unos estándares de calidad de código muy altos a la vez que reduce drásticamente los errores. Tiene una gran capacidad de automatización y es muy configurable.
 Es además una de las herramientas de análisis de código que más lenguajes de programación puede evaluar, es capaz de integrarse con hasta 5 de los repositorios más conocidos y usados a nivel mundial y automatiza gran parte del proceso de revisión del código.
-También ofrece resultados exportables hasta en 4 formatos y tiene versión tanto gratuita como de pago(más completa)
+También ofrece resultados exportables hasta en 4 formatos y tiene versión tanto gratuita(que usamos en esta práctica) como de pago(más completa)
 ## Conclusiones Code Climate
 Code Climate es una herramienta completa y versátil para mejorar la calidad del código, con amplio soporte para diferentes lenguajes, integraciones con plataformas populares, capacidad de personalización y generación de informes detallados. Su enfoque en métricas de calidad y facilidad de uso lo convierten en una opción atractiva para equipos de desarrollo en diversos entornos.
 ## Conclusión de general 
