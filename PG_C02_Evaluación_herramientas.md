@@ -1,4 +1,4 @@
-|                                                  | Codacy | Codebeat                                    | Code Climate                                                         | SonarQube |
+|                                                  |  | Codebeat                                    | Code Climate                                                         | SonarQube |
 |--------------------------------------------------|--------|---------------------------------------------|----------------------------------------------------------------------|-----------|
 | 1 - Nº Lenguajes Soportados 	                   |   36   | 	15                                        |	 11	                                                                 |	19       | 
 | 2 - Integración repositorios	                   |   5(Github, Gitlab, Bitbucket, Azure Repos y Google Cloud Repos    | 	3 (GitHub, Bitbucker y GitLab)            |	 1	                                                                 |	 5       | 
