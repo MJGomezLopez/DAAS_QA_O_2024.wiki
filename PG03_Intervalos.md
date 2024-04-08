@@ -2,44 +2,44 @@ En este apartado se presentan un resumen de los intervalos propuestos por los es
 En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de medición con SourceMeter y este otro [vídeo](https://youtu.be/8Sxzlf5Z5ng) te enseña a calcular los valores umbrales de medidas utilizando el cuartil primero y tercero.
 
 ### Métricas de paquetes
-| Nombre apellidos |    NA    |   NCL    |   NM    |   TLLOC   |
-|------------------|----------|----------|---------|-----------|
-|         Mario Lopez Matamala         |   0-0       |   0-2,5       |  0-19       |    342-342       |
-|                  |          |          |         |           |
-|                  |          |          |         |           |
-|                  |          |          |         |           |
+| Nombre apellidos      |    NA    |   NCL    |   NM    |   TLLOC     |
+|-----------------------|----------|----------|---------|-------------|
+|Mario Lopez Matamala   |   0-0    |   0-2,5  |  0-19   | 342-342     |
+|Miguel José Gómez López|   0-0    |   0-1    |  0-1    | 135.5 - 155 |
+|                       |          |          |         |             |
+|                       |          |          |         |             |
 
 ### Métricas de clases
 **Chidamber y Kemerer**
 
-| Nombre apellidos |   WMC   |   RFC   |   CBO   |   LCOM5 |   DIT   |    NOC  |  TLLOC   |
-|------------------|---------|---------|---------|---------|---------|---------|----------|
-|       Mario Lopez Matamala            |    4-21     |   6-13      |   1-3      |   1-1      |    0-0     |  0-0       |    18-79      |
-|                  |         |         |         |         |         |         |          |
-|                  |         |         |         |         |         |         |          |
-|                  |         |         |         |         |         |         |          |
+| Nombre apellidos      |   WMC   |   RFC   |   CBO   |   LCOM5 |   DIT   |   NOC   |  TLLOC   |
+|-----------------------|---------|---------|---------|---------|---------|---------|----------|
+| Mario Lopez Matamala  |  4-21   |   6-13  |   1-3   |   1-1   |   0-0   |   0-0   |  18-79   |
+|Miguel José Gómez López|  1-3    |   1-6   |   0-2   |   1-1   |   0-0   |   0-0   |   8-35   |
+|                       |         |         |         |         |         |         |          |
+|                       |         |         |         |         |         |         |          |
 
         
 
 **Lorenz y Kidd** Tamaño por clases
 
-| Nombre apellidos |    NA     |    NM     |    NOS    |    TLLOC   |
-|------------------|-----------|-----------|-----------|------------|
-|         Mario Lopez Matamala           |    0-0       |     1-13      |     12-53      |      18-79      |
-|                  |           |           |           |            |
-|                  |           |           |           |            |
-|                  |           |           |           |            |
+| Nombre apellidos      |    NA     |    NM     |    NOS    |    TLLOC   |
+|-----------------------|-----------|-----------|-----------|------------|
+|Mario Lopez Matamala   |    0-0    |     1-13  |     12-53 |      18-79 |
+|Miguel José Gómez López|    0-0    |     1-3   |   2-23    |    8-35    |
+|                       |           |           |           |            |
+|                       |           |           |           |            |
 
 
 
 ### Métricas de métodos
 
-| Nombre apellidos |   McCC   | TLLOC    |
-|------------------|----------|----------|
-|           Mario Lopez Matamala         |    1-2,5      |   3-11       |
-|                  |          |          |
-|                  |          |          |
-|                  |          |          |
+| Nombre apellidos      |   McCC   | TLLOC    |
+|-----------------------|----------|----------|
+|Mario Lopez Matamala   |  1-2,5   |   3-11   |
+|Miguel José Gómez López|  1-2.25  |   3-11   |
+|                       |          |          |
+|                       |          |          |
 
 
 
