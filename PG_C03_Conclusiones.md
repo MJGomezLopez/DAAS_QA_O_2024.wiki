@@ -15,6 +15,7 @@ Analizar los valores de las medidas (umbrales y anómalos)  desglosando por auto
 
 3. **Para las métricas de los métodos:** Vemos que la complejidad ciclomatica de los metodos es relativamente baja, por lo que entendemos que tienen pocas rutas de control de flujo independientes en cada metodo.
 
+**Hoja de calculo con los intervalos:** https://universidaddeburgos-my.sharepoint.com/:x:/g/personal/mgl1025_alu_ubu_es/EZ7ToQ-nWsNJg00rb9BzQSgB_RnVBXLN_vC6wLfYh2Gsdw?e=5OiZk4
 
 ## Conclusiones intervalos de medidas y valores anómalos del grupo 3
 
