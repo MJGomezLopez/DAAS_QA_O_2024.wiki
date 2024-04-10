@@ -38,7 +38,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |-----------------------|----------|----------|
 |Mario Lopez Matamala   |  1-2,5   |   3-11   |
 |Miguel José Gómez López|  1-2.25  |   3-11   |
-|                       |          |          |
+|Álvaro Vázquez Suárez  |   1-2    |   3-8    |
 |                       |          |          |
 
 
