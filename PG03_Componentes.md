@@ -7,7 +7,7 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 | Mario López Matamala   | Tetris                                                      |     348      |
 | Miguel José Gómez López| Tic Tac Toe (https://github.com/ericmaxwell2003/ticTacToe)  |     155      |
 | Jon Ander Incera Moreno| Ardri (https://github.com/Joseleelsuper/Ardri)              |              |
-| Alumno1/Grupo1         | Componente 14                                               |              |
+| Álvaro Vázquez Suárez  | Atari Go 2.0 (https://github.com/rorik/UBU-MetProg)         |              |
 |------------------------|-------------------------------------------------------------|--------------|
 |                        | Suma total de TLLOC                                         |              |
 
