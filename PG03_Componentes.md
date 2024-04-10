@@ -2,14 +2,14 @@ En este apartado se recogen la temática de los componentes/aplicaciones softwar
 
 La tabla se tiene que rellenar con los datos concretos de los resultados de cada estudiante o grupo de estudiantes
 
-| Nombre apellidos       | Descripción del componente/aplicación                       | TLLOC totales|
-|------------------------|-------------------------------------------------------------|--------------|
-| Mario López Matamala   | Tetris  (https://github.com/janbodnar/Java-Tetris-Game)     |     342      |
-| Miguel José Gómez López| Tic Tac Toe (https://github.com/ericmaxwell2003/ticTacToe)  |     155      |
-| Jon Ander Incera Moreno| Quantic (https://github.com/ivaanesteepar/Metodologia-de-la-Programacion)              |              |
-| Álvaro Vázquez Suárez  | Atari Go 2.0 (https://github.com/rorik/UBU-MetProg)         |697,25        |
-|------------------------|-------------------------------------------------------------|--------------|
-|                        | Suma total de TLLOC                                         |              |
+| Nombre apellidos       | Descripción del componente/aplicación                                      | TLLOC totales|
+|------------------------|----------------------------------------------------------------------------|--------------|
+| Mario López Matamala   | Tetris  (https://github.com/janbodnar/Java-Tetris-Game)                    |     342      |
+| Miguel José Gómez López| Tic Tac Toe (https://github.com/ericmaxwell2003/ticTacToe)                 |     155      |
+| Jon Ander Incera Moreno| Quantik (https://github.com/ivaanesteepar/Metodologia-de-la-Programacion)  |              |
+| Álvaro Vázquez Suárez  | Atari Go 2.0 (https://github.com/rorik/UBU-MetProg)                        |   697,25     |
+|------------------------|----------------------------------------------------------------------------|--------------|
+|                        | Suma total de TLLOC                                                        |              |
 
 
 
