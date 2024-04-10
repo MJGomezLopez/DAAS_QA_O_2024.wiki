@@ -9,6 +9,7 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 | Jon Ander Incera Moreno| Ardri (https://github.com/Joseleelsuper/Ardri)              |              |
 | Álvaro Vázquez Suárez  | Atari Go 2.0 (https://github.com/rorik/UBU-MetProg)         |
 697,25   |
+|
 |------------------------|-------------------------------------------------------------|--------------|
 |                        | Suma total de TLLOC                                         |              |
 
