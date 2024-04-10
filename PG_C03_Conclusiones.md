@@ -1,7 +1,16 @@
 ## Conclusiones intervalos de medidas y valores anómalos del grupo 1
 
-Analizar los valores de las medidas (umbrales y anómalos)  desglosando por autor/tipo de entidad y por tipo de característica de la entidad de código (tamaño complejidad, herencia...) 
+1. **Para las métricas de paquetes**: En el análisis de las métricas de paquetes, se observa que no hay atributos. Además, se identifica un numero bajo de clases y métodos. Esto sugiere una posible simplicidad en la estructura y contenido de los paquetes. 
 
+2. **Para las métricas de las clases:** 
+
+> 2.1 _Según Chidamber y Kemerer: Con WMC podemos intuir que algunos métodos dentro de las clases pueden tener una complejidad notablemente variada. Con DIT y NOC, al ser ambos 0, vemos una estructura de herencia plana con poca jerarquía. Con RFC y CBO observamos que hay una interacción controlada y una dependencia limitada entre las clases al ser valores modestos. Por último, con LCOM5 vemos una variabilidad mínima, lo que indica consistencia en la relación entre atributos y métodos en las clases analizadas. 
+
+> 2.2 _Según Lorenz y Kidd: No existen atributos en las clases, el número de métodos es bastante pequeño pero el número de sobrecargas en las clases puede ser algo elevado en base al número de líneas de código. 
+
+3. **Para las métricas de los métodos:** La complejidad ciclomática de los métodos es muy baja, lo que indica una estructura de control simple y directa, sin rodeos y fácil de entender, lo cual es beneficioso.
+
+**Hoja de calculo con los intervalos:** https://universidaddeburgos-my.sharepoint.com/:x:/g/personal/mlm1015_alu_ubu_es/EeQwbOaBw4ZJrRP6xuf1EuoBvjMh0Caa0vp_WSsfLSMFLQ?e=BwZtSv
 
 ## Conclusiones intervalos de medidas y valores anómalos para TIC-TAC-TOE
 
@@ -13,7 +22,7 @@ Analizar los valores de las medidas (umbrales y anómalos)  desglosando por auto
 
 > 2.2 _Según Lorenz y Kidd:_ Por lo que vemos, las clases no tienen atributos (NA) y tienen entre 1 y 3 métodos (NM), pero el número de sobrecargas en las clases (NOS) para las líneas que se analizaron (TLLOC).
 
-3. **Para las métricas de los métodos:** Vemos que la complejidad ciclomatica de los metodos es relativamente baja, por lo que entendemos que tienen pocas rutas de control de flujo independientes en cada metodo.
+3. **Para las métricas de los métodos:** Vemos que la complejidad ciclomatica de los metodos es relativamente baja, por lo que entendemos que tienen pocas rutas de control de flujo independientes en cada metodo. 
 
 **Hoja de calculo con los intervalos:** https://universidaddeburgos-my.sharepoint.com/:x:/g/personal/mgl1025_alu_ubu_es/EZ7ToQ-nWsNJg00rb9BzQSgB_RnVBXLN_vC6wLfYh2Gsdw?e=5OiZk4
 
