@@ -14,7 +14,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 | Nombre apellidos      |   WMC   |   RFC   |   CBO   |   LCOM5 |   DIT   |   NOC   |  TLLOC   |
 |-----------------------|---------|---------|---------|---------|---------|---------|----------|
-| Mario Lopez Matamala  |  4-21   |   6-13  |   1-3   |   1-1   |   0-0   |   0-0   |  18-79   |
+| Mario Lopez Matamala  |  4-21   |   6-13  |   1-3   |   1-1   |   0-0   |   0-0   |  18-81   |
 |Miguel José Gómez López|  1-3    |   1-6   |   0-2   |   1-1   |   0-0   |   0-0   |   8-35   |
 |                       |         |         |         |         |         |         |          |
 |                       |         |         |         |         |         |         |          |
@@ -25,7 +25,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 | Nombre apellidos      |    NA     |    NM     |    NOS    |    TLLOC   |
 |-----------------------|-----------|-----------|-----------|------------|
-|Mario Lopez Matamala   |    0-0    |     1-13  |     12-53 |      18-79 |
+|Mario Lopez Matamala   |    0-0    |     1-13  |     12-53 |      18-81 |
 |Miguel José Gómez López|    0-0    |     1-3   |   2-23    |    8-35    |
 |                       |           |           |           |            |
 |                       |           |           |           |            |
