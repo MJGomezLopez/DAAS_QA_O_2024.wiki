@@ -56,4 +56,14 @@ https://universidaddeburgos-my.sharepoint.com/:x:/g/personal/erp1004_alu_ubu_es/
 
 ## Conclusión de general convergencia
 
-Analizar los datos en común 
+**¿Convergen los estadísticos Q1 y Q3 en los diferentes proyectos seleccionados? ¿Ocurre lo mismo con la media aritmética y la mediana?**
+Sí, los estadísticos Q1 y Q3 convergen en los diferentes proyectos, lo que significa que los datos se distribuyen de manera similar en cada uno. Esto también ocurre con la media aritmética y la mediana.
+
+**¿Es posible la evaluación automatizada de un proyecto a través de valores estadísticos de sus métricas?**
+Sí, es posible evaluar automáticamente un proyecto utilizando valores estadísticos de métricas. Sin embargo, estas métricas deben interpretarse junto con otras consideraciones para obtener una imagen completa de la calidad del software.
+
+**¿Los valores de las métricas pueden depender de los tipos de software?**
+Sí, los valores de las métricas pueden variar dependiendo del tipo de software. Esto se debe a que diferentes tipos de software tienen diferentes requisitos y complejidades.
+
+**¿El proceso puede influir en la calidad del producto? ¿Crees que sería interesante añadir al estudio métricas de proceso? ¿Cuáles?**
+Sí, el proceso de desarrollo de software puede influir en la calidad del producto final. Sería interesante añadir métricas de proceso, como el tiempo de planificación o el número de revisiones de código, para comprender mejor cómo afecta el proceso a la calidad del software.
