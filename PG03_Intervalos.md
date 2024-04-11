@@ -6,6 +6,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |-----------------------|----------|----------|---------|-------------|
 |Mario Lopez Matamala   |   0-0    |   0-2,5  |  0-19   | 342-342     |
 |Miguel José Gómez López|   0-0    |   0-1    |  0-1    | 135.5 - 155 |
+|Jon Ander Incera Moreno|   0-0    |   0-1,75 |  3-22,5 |  126,5-699,5|
 |Álvaro Vázquez Suárez  |   0-0    | 0,25-3,5 |3,75-28,3|172,25-697,25|
 |Elena Recio Pérez      |   0-0    |  0-1,25  |   0-8   |   814-814   |
 
