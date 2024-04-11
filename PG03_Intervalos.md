@@ -28,7 +28,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |Mario Lopez Matamala   |    0-0    |     1-13  |     12-53 |      18-81 |
 |Miguel José Gómez López|    0-0    |     1-3   |   2-23    |    8-35    |
 |Álvaro Vázquez Suárez  |    0-0    | 5,75-13,3 |   7-45    |  22,5-68,5 |
-| Elena Recio Pérez     |           |           |           |            |
+| Elena Recio Pérez     |    0-0    |    2-9    |   31-105  |   71-171   |
 
 
 
