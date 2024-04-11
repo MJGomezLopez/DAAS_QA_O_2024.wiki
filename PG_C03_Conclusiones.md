@@ -39,7 +39,22 @@
 **Hoja de calculo con los invervalos**
 https://universidaddeburgos-my.sharepoint.com/:x:/g/personal/jim1002_alu_ubu_es/EUaG3NOzbNVJltD1XLly72ABMB2U9LGc9sQiojWVZDdoRA?e=bacnil
 
-## Conclusiones intervalos de medidas y valores anómalos para Parchís
+
+## Conclusiones intervalos de medidas y valores anómalos para Atari Go 2.0
+
+1. **Para las métricas de paquetes**: En el análisis de las métricas de paquetes, se observa que hay clases con una estructura de herencia poco flexible. Sin embargo hay otras que tienen muchas subclases complejas
+
+2. **Para las métricas de las clases:** 
+
+> 2.1 _Según Chidamber y Kemerer: Es destacable el valor de la métrica LCOM5. Hay clases con métodos altamente relacionados, pero sin embargo hay otras en las que los métodos no están relacionados, indicado por el alto valor 22,5.
+
+> 2.2 _Según Lorenz y Kidd: La métrica NM nos indica que hay clases que tienen hasta casi 14 métodos, lo que es un valor bastante elevado.
+
+3. **Para las métricas de los métodos:** La métrica de complejidad ciclomática nos indica en este caso que los metodos son simples y faciles de mantener y entender.
+
+**Hoja de calculo con los intervalos:** https://universidaddeburgos-my.sharepoint.com/:x:/g/personal/xvs1001_alu_ubu_es/EbStlpRTSIpGnJ5J4kFmr-wBH98iAIIabgxyfcbWup7Zbw?e=dlHzJU
+
+## Conclusiones intervalos de medidas y valores anómalos para Parchis
 1. **Para las métricas de paquetes**: Los paquetes no tienen atributos y la mayoría tienen pocas clases y métodos. Los intervalos de los percentiles para NA, NCL, NM y TLLOC son 0-0, 0-1.25, 0-8 y 814-814 respectivamente.
 
 2. **Para las métricas de las clases:**
