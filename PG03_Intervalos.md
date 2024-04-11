@@ -17,6 +17,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |-----------------------|---------|---------|---------|---------|---------|---------|----------|
 | Mario Lopez Matamala  |  4-21   |   6-13  |   1-3   |   1-1   |   0-0   |   0-0   |  18-81   |
 |Miguel José Gómez López|  1-3    |   1-6   |   0-2   |   1-1   |   0-0   |   0-0   |   8-35   |
+|Jon Ander Incera Moreno|  8-32   |  10-19  |   2-7   |   1-1   |   0-0   |   0-0   |   37-107 |
 |Álvaro Vázquez Suárez  |  5-22,5 |5,75-20,5|   2-5   |  5-22,5 |  0-0,25 |   0-0   | 22,5-68,5|
 | Elena Recio Pérez     |  2-26   |   3-15  |   0-3   |   1-7   |   0-0   |   0-0   |  71-171  |
 
@@ -28,6 +29,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |-----------------------|-----------|-----------|-----------|------------|
 |Mario Lopez Matamala   |    0-0    |     1-13  |     12-53 |      18-81 |
 |Miguel José Gómez López|    0-0    |     1-3   |   2-23    |    8-35    |
+|Jon Ander Incera Moreno|    0-0    |    7-10   |   15-81   |    37-107  |
 |Álvaro Vázquez Suárez  |    0-0    | 5,75-13,3 |   7-45    |  22,5-68,5 |
 | Elena Recio Pérez     |    0-0    |    2-9    |   31-105  |   71-171   |
 
