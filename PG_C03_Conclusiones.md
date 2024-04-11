@@ -26,10 +26,18 @@
 
 **Hoja de calculo con los intervalos:** https://universidaddeburgos-my.sharepoint.com/:x:/g/personal/mgl1025_alu_ubu_es/EZ7ToQ-nWsNJg00rb9BzQSgB_RnVBXLN_vC6wLfYh2Gsdw?e=5OiZk4
 
-## Conclusiones intervalos de medidas y valores anómalos del grupo 3
+## Conclusiones intervalos de medidas y valores anómalos del Quantik
+1. **Para las métricas de paquetes**: En cuanto a las métricas de paquetes, se observa que el número de clases (NA) está en el rango de 0-0, lo que sugiere que el proyecto no está dividido en múltiples paquetes. La complejidad de los paquetes (NCL) varía entre 0-1.75, lo que indica que algunos paquetes pueden tener una complejidad moderada. El número medio de métodos por clase (NM) oscila entre 3 y 22.5, lo que sugiere una variedad en la complejidad de las clases.
+2. **Para las métricas de las clases**: 
 
+>2.1 Según Chidamber y Kemerer: El Weighted Methods per Class (WMC) sugiere que las clases son relativamente fáciles de mantener, ya que no tienen una complejidad excesiva en términos de métodos. La baja Depth of Inheritance Tree (DIT) indica que las clases no son muy complejas en términos de herencia, aunque la reutilización podría mejorarse. Esto se refuerza con el bajo número de Children per Class (NOC). La falta de acoplamiento entre clases (CBO) sugiere un bajo nivel de dependencia entre estas, y la Relative Complexity (RFC) indica que las clases son fáciles de entender y menos propensas a fallos.
 
+>2.2 Según Lorenz y Kidd: Las clases no presentan atributos (NA) y tienen un número reducido de métodos (NM), con un número variable de sobrecargas (NOS) para las líneas analizadas (TLLOC).
 
+3. **Para las métricas de los métodos**: La baja complejidad ciclomática de los métodos sugiere que tienen un número limitado de rutas de control de flujo independientes, lo que los hace más fáciles de entender y mantener.
+
+**Hoja de calculo con los invervalos**
+https://universidaddeburgos-my.sharepoint.com/:x:/g/personal/jim1002_alu_ubu_es/EUaG3NOzbNVJltD1XLly72ABMB2U9LGc9sQiojWVZDdoRA?e=bacnil
 
 ## Conclusiones intervalos de medidas y valores anómalos para Parchís
 1. **Para las métricas de paquetes**: Los paquetes no tienen atributos y la mayoría tienen pocas clases y métodos. Los intervalos de los percentiles para NA, NCL, NM y TLLOC son 0-0, 0-1.25, 0-8 y 814-814 respectivamente.
