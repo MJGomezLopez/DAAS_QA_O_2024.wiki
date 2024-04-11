@@ -1,4 +1,4 @@
-## Conclusiones intervalos de medidas y valores anómalos del grupo 1
+## Conclusiones intervalos de medidas y valores anómalos para Tetris
 
 1. **Para las métricas de paquetes**: En el análisis de las métricas de paquetes, se observa que no hay atributos. Además, se identifica un numero bajo de clases y métodos. Esto sugiere una posible simplicidad en la estructura y contenido de los paquetes. 
 
