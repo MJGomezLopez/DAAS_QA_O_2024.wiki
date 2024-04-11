@@ -41,6 +41,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |-----------------------|----------|----------|
 |Mario Lopez Matamala   |  1-2,5   |   3-11   |
 |Miguel José Gómez López|  1-2.25  |   3-11   |
+|Jon Ander Incera Moreno|  1-3     |   3-9    |
 |Álvaro Vázquez Suárez  |   1-2    |   3-8    |
 | Elena Recio Pérez     |  1-2,25  |   1-21   |
 
