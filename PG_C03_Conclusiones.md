@@ -31,7 +31,7 @@
 
 
 
-## Conclusiones intervalos de medidas y valores anómalos del grupo 4
+## Conclusiones intervalos de medidas y valores anómalos para Parchís
 
 
 
