@@ -43,7 +43,7 @@
 3. **Para las métricas de los métodos:**  La complejidad ciclomática de los métodos es relativamente baja, lo que indica que tienen pocas rutas de control de flujo independientes en cada método. Los intervalos de los percentiles para McCC y TLLOC son 1-2.25 y 1-21 respectivamente. 
 
 **Hoja de calculo con los intervalos:** 
-
+https://universidaddeburgos-my.sharepoint.com/:x:/g/personal/erp1004_alu_ubu_es/EWjp0yWWbalEpDlGdzHGYNcBsfA17vJfADFjM573mQyyng?e=uYdGAZ
 
 
 ## Conclusión de general convergencia
