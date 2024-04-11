@@ -7,7 +7,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |Mario Lopez Matamala   |   0-0    |   0-2,5  |  0-19   | 342-342     |
 |Miguel José Gómez López|   0-0    |   0-1    |  0-1    | 135.5 - 155 |
 |Álvaro Vázquez Suárez  |   0-0    | 0,25-3,5 |3,75-28,3|172,25-697,25|
-|                       |          |          |         |             |
+|Elena Recio Pérez      |   0-0    |  0-1,25  |   0-8   |   814-814   |
 
 ### Métricas de clases
 **Chidamber y Kemerer**
@@ -17,7 +17,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Mario Lopez Matamala  |  4-21   |   6-13  |   1-3   |   1-1   |   0-0   |   0-0   |  18-81   |
 |Miguel José Gómez López|  1-3    |   1-6   |   0-2   |   1-1   |   0-0   |   0-0   |   8-35   |
 |Álvaro Vázquez Suárez  |  5-22,5 |5,75-20,5|   2-5   |  5-22,5 |  0-0,25 |   0-0   | 22,5-68,5|
-|                       |         |         |         |         |         |         |          |
+| Elena Recio Pérez     |  2-26   |   3-15  |   0-3   |   1-7   |   0-0   |   0-0   |  71-171  |
 
         
 
@@ -28,7 +28,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |Mario Lopez Matamala   |    0-0    |     1-13  |     12-53 |      18-81 |
 |Miguel José Gómez López|    0-0    |     1-3   |   2-23    |    8-35    |
 |Álvaro Vázquez Suárez  |    0-0    | 5,75-13,3 |   7-45    |  22,5-68,5 |
-|                       |           |           |           |            |
+| Elena Recio Pérez     |           |           |           |            |
 
 
 
@@ -39,7 +39,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |Mario Lopez Matamala   |  1-2,5   |   3-11   |
 |Miguel José Gómez López|  1-2.25  |   3-11   |
 |Álvaro Vázquez Suárez  |   1-2    |   3-8    |
-|                       |          |          |
+| Elena Recio Pérez     |  1-2,25  |   1-21   |
 
 
 
