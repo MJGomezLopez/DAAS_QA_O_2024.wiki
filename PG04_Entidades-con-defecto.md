@@ -37,14 +37,15 @@ C6: Otras consultas aplicadas para la detección.
 
 **Defectos dentro de clases- Complejidad innecesaria**
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+|     C1     |     C2    |     C3        |    C4    |          C5             |     C6             |
+|------------|-----------|---------------|----------|-------------------------|--------------------|
+|GOD CLASS   |   CLASE   |Pokemon        |https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/pokemon/Pokemon.java|                         |        InCode             |
+|GOD CLASS   |   CLASE   |Battle         |https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/gym/Battle.java|                         |    InCode                       |
+|GOD CLASS   |   CLASE   |RequestHandler |https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/main/RequestHandler.java|                         |      InCode              |
+|GOD CLASS   |   CLASE   |PokemonDetails |https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/player/PlayerProfile.java|                         |      InCode              |
+|GOD CLASS   |   CLASE   |PlayerProfile  |https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/pokemon/PokemonDetails.java|                         |         InCode           |
+
+
 
 
 
