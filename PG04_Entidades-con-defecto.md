@@ -24,14 +24,16 @@ C6: Otras consultas aplicadas para la detección.
 
 **Defectos dentro de clases- Medibles**
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+
+|     C1     |     C2    |         C3       |    C4    |          C5             |        C6          |
+|------------|-----------|------------------|----------|-------------------------|--------------------|
+|  COMMENT   |   CLASE   |RequestInterceptor|https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/listener/RequestInterceptor.java|                         |        PMD         |
+|  COMMENT   |   CLASE   |Listener          |https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/listener/Listener.java|                         |        PMD         |
+|  COMMENT   |   CLASE   |TutorialListener  |https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/listener/TutorialListener.java|                         |        PMD         |
+|  COMMENT   |   CLASE   |PokemonListener   |https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/listener/PokemonListener.java|                         |        PMD         |
+|  COMMENT   |   CLASE   |HeartbeatListener |https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/listener/HeartbeatListener.java|                         |        PMD         |
+|  COMMENT   |   CLASE   |LocationListener  |https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/listener/LocationListener.java|                         |        PMD         |
+
 
 **Defectos dentro de clases- Complejidad innecesaria**
 
