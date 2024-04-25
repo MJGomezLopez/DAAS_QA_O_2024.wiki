@@ -7,9 +7,9 @@ La identificación de defectos mediante reglas de detección puede ser objetiva,
 Si, las métricas de código ayudan a detectar defectos al ofrecer datos cuantitativos sobre aspectos como complejidad y tamaño. Estos datos indican áreas problemáticas para enfocar los esfuerzos de revisión y prueba.
 
 
-## Conclusiones aplicaciones de identificación de defectos del grupo 3
+## ¿Todos los defectos de código pueden ser localizados con métricas de código? Indica algún ejemplo de los obtenidos después de realizar la práctica.
 
-Analizar la experiencia de identificación de defectos mediante herammientas y la necesidad de revisiones humanas por expertos para evitar falsos negativos. 
+No, las métricas de código no pueden detectar todos los defectos. Aunque ofrecen datos sobre aspectos como complejidad y tamaño, no abordan problemas de lógica sutiles o relacionados con el diseño. Además, no sustituyen la revisión manual del código y las pruebas exhaustivas.  
 
 ## Respecto a la herramienta Incode ¿qué fortalezas y debilidades idénticas en su funcionalidad relaciona con la detección de defectos de código?
  
@@ -17,6 +17,6 @@ Incode realiza un análisis exhaustivo del código, detectando una amplia varied
 
 
 
-## Conclusión de general convergencia
+## Respecto a la herramienta PMD ¿qué fortalezas y debilidades idénticas en su funcionalidad relaciona con la detección de defectos de código?
 
 PMD ofrece reglas predefinidas en la codificación, el rendimiento y la mantenibilidad. Además, se pueden personalizar las reglas existentes o crear nuevas. PMD se puede integrar fácilmente en el proceso de construcción del proyecto, y proporciona informes detallados sobre los problemas encontrados, incluyendo información sobre la ubicación en el código y sugerencias para la corrección. Por el contrario, algunas reglas de PMD pueden generar falsos positivos. Aunque es eficaz para identificar problemas de código comunes, puede tener limitaciones en la detección de problemas más complejos. Por último, solo está diseñado específicamente para proyectos Java.
