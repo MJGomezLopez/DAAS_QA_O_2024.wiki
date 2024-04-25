@@ -121,14 +121,22 @@ C6: Otras consultas aplicadas para la detección.
 
 **Defectos entre clases – Responsabilidad**
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+|     C1            |     C2      |     C3                       |    C4       |          C5             |     C6             |
+|-------------------|-------------|------------------------------|-------------|-------------------------|--------------------|
+|Feature Class      |   MÉTODO    |setSignature()                |<a href="https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/util/Signature.java#L46">Linea 46</a>|                         |InCode              |
+|Feature Class      |   MÉTODO    |getDefault()                  |<a href="https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/device/LocationFixes.java#L41">Linea 41</a>|                         |InCode              |
+|Feature Class      |   MÉTODO    |encounter()                   |<a href="https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/map/pokemon/DiskEncounter.java#L24">Linea 24</a>|                         |InCode              |
+|Feature Class      |   MÉTODO    |details()                     |<a href="https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/map/pokemon/Encounter.java#L78">Linea 78</a>|                         |InCode              |
+|Feature Class      |   MÉTODO    |encounter()                   |<a href="https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/gym/Gym.java#L112">Linea 112</a>|                         |InCode              |
+|Message Chains     |   MÉTODO    |main()                        |https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/sample/src/main/java/com/pokegoapi/examples/FightGymExample.java#L65
+linea 65             |                         |InCode              |
+|Message Chains     |   MÉTODO    |size()                        |https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/inventory/PokeBank.java#L207linea 207|                         |InCode              |
+|Message Chains     |   MÉTODO    |inRangeForLuredPokemon()      |https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/map/fort/Fort.java#L87
+linea 87|                         |InCode              |
+|Message Chains     |   MÉTODO    |inRange()                     |https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/map/fort/Pokestop.java#L56
+linea 56|                         |InCode              |
+
+message chains
 
 
 **Defectos entre clases- Adecuación al cambio**
