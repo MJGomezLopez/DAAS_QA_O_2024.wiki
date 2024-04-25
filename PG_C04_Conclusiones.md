@@ -18,4 +18,4 @@ Incode realiza un análisis exhaustivo del código, detectando una amplia varied
 
 ## Conclusión de general convergencia
 
-Analizar los datos en común 
+PMD ofrece reglas predefinidas en la codificación, el rendimiento y la mantenibilidad. Además, se pueden personalizar las reglas existentes o crear nuevas. PMD se puede integrar fácilmente en el proceso de construcción del proyecto, y proporciona informes detallados sobre los problemas encontrados, incluyendo información sobre la ubicación en el código y sugerencias para la corrección. Por el contrario, algunas reglas de PMD pueden generar falsos positivos. Aunque es eficaz para identificar problemas de código comunes, puede tener limitaciones en la detección de problemas más complejos. Por último, solo está diseñado específicamente para proyectos Java.
