@@ -64,14 +64,14 @@ C6: Otras consultas aplicadas para la detección.
 
 **Defectos dentro de clases -  Lógica condicional**
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+|      C1      |     C2    |             C3             |    C4                                                                                                                                                              |          C5             |     C6             |
+|--------------|-----------|----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------|--------------------|
+|NULLASSIGNMENT|   CLASE   |GoogleUserCredentialProvide |<a href="https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/auth/GoogleUserCredentialProvider.java">Toda la clase</a>|                         |        PMD         |
+|NULLASSIGNMENT|   CLASE   |PtcCredentialProvider       |<a href="https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/auth/PtcCredentialProvider.java">Toda la clase</a>       |                         |        PMD         |
+|NULLASSIGNMENT|   CLASE   |GoogleAuthTokenJson         |<a href="https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/auth/GoogleAuthTokenJson.java">Toda la clase</a>         |                         |        PMD         |
+|NULLASSIGNMENT|   CLASE   |GoogleAutoCredentialProvider|<a href="https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/auth/GoogleAutoCredentialProvider.java">Toda la clase</a>|                         |        PMD         |
+|NULLASSIGNMENT|   CLASE   |GoogleCredentialProvide     |<a href="https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/auth/GoogleCredentialProvider.java">Toda la clase</a>    |                         |        PMD         |
+|              |           |                            |                                                                                                                                                                    |                         |                    |
 
 
 **Defectos entre clases - Datos**
