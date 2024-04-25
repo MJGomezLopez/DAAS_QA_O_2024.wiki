@@ -78,12 +78,13 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+| DATA CLASS  |   CLASE   |Settings                                                                                                                                                                                |<a href="https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/settings/Settings.java">Toda la clase</a>|                         |InCode              |
+| DATA CLASS  |   CLASE   |MapSettings                                                                                                                                                                             |<a href="https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/settings/MapSettings.java">Toda la clase</a>|                         |InCode              |
+| DATA CLASS  |   CLASE   |GoogleAuthTokenJson                                                                                                                                                                     |<a href="https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/auth/GoogleAuthTokenJson.java">Toda la clase</a>|                         |InCode y PMD        |
+| DATA CLASS  |   CLASE   |Response                                                                                                                                                                                |<a href="https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/util/hash/pokehash/PokeHashProvider.java">Toda la clase</a>|                         |InCode              |
+| DATA CLASS  |   CLASE   |Evolution                                                                                                                                                                               |<a href="https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/util/hash/Hash.java">Toda la clase</a>|                         |InCode              |
+| DATA CLASS  |   CLASE   |Hash                                                                                                                                                                                    |<a href="https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/pokemon/Evolution.java">Toda la clase</a>|                         |InCode              |
+
 
 
 **Defectos entre clases – Herencia**
