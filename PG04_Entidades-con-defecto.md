@@ -25,25 +25,25 @@ C6: Otras consultas aplicadas para la detección.
 **Defectos dentro de clases- Medibles**
 
 
-|     C1     |     C2    |         C3       |    C4    |          C5             |        C6          |
-|------------|-----------|------------------|----------|-------------------------|--------------------|
-|  COMMENT   |   CLASE   |RequestInterceptor|https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/listener/RequestInterceptor.java|                         |        PMD         |
-|  COMMENT   |   CLASE   |Listener          |https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/listener/Listener.java|                         |        PMD         |
-|  COMMENT   |   CLASE   |TutorialListener  |https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/listener/TutorialListener.java|                         |        PMD         |
-|  COMMENT   |   CLASE   |PokemonListener   |https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/listener/PokemonListener.java|                         |        PMD         |
-|  COMMENT   |   CLASE   |HeartbeatListener |https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/listener/HeartbeatListener.java|                         |        PMD         |
-|  COMMENT   |   CLASE   |LocationListener  |https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/listener/LocationListener.java|                         |        PMD         |
+|     C1     |     C2    |         C3       |    C4                                                                                                                                                            |          C5             |        C6          |
+|------------|-----------|------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------|--------------------|
+|  COMMENT   |   CLASE   |RequestInterceptor|<a href="https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/listener/RequestInterceptor.java">Toda la clase</a>|                         |        PMD         |
+|  COMMENT   |   CLASE   |Listener          |<a href="https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/listener/Listener.java">Toda la clase</a>          |                         |        PMD         |
+|  COMMENT   |   CLASE   |TutorialListener  |<a href="https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/listener/TutorialListener.java">Toda la clase</a>  |                         |        PMD         |
+|  COMMENT   |   CLASE   |PokemonListener   |<a href="https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/listener/PokemonListener.java">Toda la clase</a>   |                         |        PMD         |
+|  COMMENT   |   CLASE   |HeartbeatListener |<a href="https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/listener/HeartbeatListener.java">Toda la clase</a> |                         |        PMD         |
+|  COMMENT   |   CLASE   |LocationListener  |<a href="https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/listener/LocationListener.java">Toda la clase</a>  |                         |        PMD         |
 
 
 **Defectos dentro de clases- Complejidad innecesaria**
 
-|     C1     |     C2    |     C3        |    C4    |          C5             |     C6             |
-|------------|-----------|---------------|----------|-------------------------|--------------------|
-|GOD CLASS   |   CLASE   |Pokemon        |https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/pokemon/Pokemon.java|                         |        InCode             |
-|GOD CLASS   |   CLASE   |Battle         |https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/gym/Battle.java|                         |    InCode                       |
-|GOD CLASS   |   CLASE   |RequestHandler |https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/main/RequestHandler.java|                         |      InCode              |
-|GOD CLASS   |   CLASE   |PokemonDetails |https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/player/PlayerProfile.java|                         |      InCode              |
-|GOD CLASS   |   CLASE   |PlayerProfile  |https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/pokemon/PokemonDetails.java|                         |         InCode           |
+|     C1     |     C2    |     C3        |    C4                                                                                                                                                       |          C5             |     C6             |
+|------------|-----------|---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------|--------------------|
+|GOD CLASS   |   CLASE   |Pokemon        |<a href="https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/pokemon/Pokemon.java">Toda la clase</a>       |                         |        InCode      |
+|GOD CLASS   |   CLASE   |Battle         |<a href="https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/gym/Battle.java">Toda la clase</a>            |                         |    InCode          |
+|GOD CLASS   |   CLASE   |RequestHandler |<a href="https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/main/RequestHandler.java">Toda la clase</a>       |                         |      InCode        |
+|GOD CLASS   |   CLASE   |PokemonDetails |<a href="https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/player/PlayerProfile.java">Toda la clase</a>  |                         |      InCode        |
+|GOD CLASS   |   CLASE   |PlayerProfile  |<a href="https://github.com/Grover-c13/PokeGOAPI-Java/blob/Development/library/src/main/java/com/pokegoapi/api/pokemon/PokemonDetails.java">Toda la clase</a>|                         |         InCode     |
 
 
 
