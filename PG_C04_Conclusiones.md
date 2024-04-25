@@ -10,10 +10,9 @@ Analizar la experiencia de identificación de defectos mediante herammientas y l
 
 Analizar la experiencia de identificación de defectos mediante herammientas y la necesidad de revisiones humanas por expertos para evitar falsos negativos. 
 
-## Conclusiones aplicaciones de identificación de defectos del grupo 4
-
-Analizar la experiencia de identificación de defectos mediante herammientas y la necesidad de revisiones humanas por expertos para evitar falsos negativos.  
-
+## Respecto a la herramienta Incode ¿qué fortalezas y debilidades idénticas en su funcionalidad relaciona con la detección de defectos de código?
+ 
+Incode realiza un análisis exhaustivo del código, detectando una amplia variedad de problemas, como errores de sintaxis, vulnerabilidades de seguridad y malas prácticas de codificación. Proporciona en una interfaz gráfica informes detallados con las ubicaciones donde se encuentran los problemas, sugerencias y métricas de calidad de código. Por contra, incode no permite cualquier tipo de lenguajes sino mas bien un número reducido. La versión gratuita solo permite analizar hasta 100.000 líneas de código.
 
 
 
